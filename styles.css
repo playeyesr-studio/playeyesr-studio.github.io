@@ -94,3 +94,12 @@
 .hero-card-turtle-artwork{display:block;width:100%;height:100%;object-fit:contain;object-position:center;background:#174751}
 .hero-stamp{top:5%;right:5%}
 @media(max-width:720px){.hero-stamp{display:none}}
+
+/* Fit complete game marks inside dedicated logo plates. */
+.hero-card{height:360px;grid-template-rows:auto 120px minmax(0,1fr) auto}
+.hero-card-logo{height:120px;min-height:0;padding:6px;display:grid;place-items:center;overflow:hidden}
+.hero-card-logo img{position:static;display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center;transform:none}
+.hero-card-art{min-height:0}
+.hero-card-turtle-artwork{position:static;width:100%;height:100%;object-fit:contain;object-position:center;transform:none}
+@media(max-width:720px){.hero-card{height:316px;grid-template-rows:auto 108px minmax(0,1fr) auto}.hero-card-logo{height:108px;padding:5px}}
+@media(max-width:390px){.hero-card{height:304px;grid-template-rows:auto 100px minmax(0,1fr) auto}.hero-card-logo{height:100px}}
