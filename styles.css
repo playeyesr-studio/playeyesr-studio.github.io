@@ -81,3 +81,5 @@
 
 @media(min-width:721px){.hero-art{left:-28px}.main-nav .nav-cta{font-size:9px;padding:6px 7px}.nav-cta span{margin-left:4px}}
 @media(max-width:720px){.hero-art{left:0}}
+
+@media(min-width:721px) and (max-width:1280px){.demo-grid{grid-template-columns:minmax(0,1fr)}.main-nav .nav-cta{font-size:0;padding:7px 8px}.main-nav .nav-cta span{font-size:16px;margin:0}}
