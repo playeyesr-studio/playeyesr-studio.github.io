@@ -71,3 +71,5 @@
 @media(max-width:980px){.demo-grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:720px){.hero-card{width:204px;height:286px;grid-template-rows:auto 64px minmax(0,1fr) auto;gap:6px;padding:12px}.hero-card-logo{height:64px}.hero-card-caption{font-size:6.5px}.demo-card{grid-template-columns:minmax(0,1fr)}.demo-card-logo{min-height:165px;padding:15px}.demo-card-logo img{max-height:140px}.demo-card-copy{padding:22px 20px}.demo-card-copy h3{font-size:25px}.contact-links{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:390px){.hero-card{width:194px;height:270px;padding:10px}.hero-card-logo{height:58px}.hero-card-caption{white-space:normal}.demo-card-copy .button{width:100%}}
+
+@media(min-width:721px) and (max-width:1280px){.hero-art{transform:scale(.82);transform-origin:center}.site-header{padding-inline:24px}.brand{gap:8px}.brand-name{font-size:11px}.brand-mark{width:27px;height:27px}.main-nav{gap:8px}.main-nav>a{font-size:10px}.main-nav .nav-cta{font-size:9px;padding:7px 8px}}
