@@ -83,3 +83,8 @@
 @media(max-width:720px){.hero-art{left:0}}
 
 @media(min-width:721px) and (max-width:1280px){.demo-grid{grid-template-columns:minmax(0,1fr)}.main-nav .nav-cta{font-size:0;padding:7px 8px}.main-nav .nav-cta span{font-size:16px;margin:0}}
+
+/* Give the lime and cyan title lettering a dark, high-contrast plate. */
+.hero-card-turtle .hero-card-logo{background:linear-gradient(145deg,#102f38,#174751);border:1px solid #d8fff033;padding:4px}
+.demo-card-turtle .demo-card-logo{background:linear-gradient(145deg,#102f38,#174751 58%,#1c5660)}
+.demo-card-turtle .demo-card-logo img{filter:drop-shadow(0 2px 1px #06191d99)}
