@@ -88,3 +88,9 @@
 .hero-card-turtle .hero-card-logo{background:linear-gradient(145deg,#102f38,#174751);border:1px solid #d8fff033;padding:4px}
 .demo-card-turtle .demo-card-logo{background:linear-gradient(145deg,#102f38,#174751 58%,#1c5660)}
 .demo-card-turtle .demo-card-logo img{filter:drop-shadow(0 2px 1px #06191d99)}
+
+/* Keep the Turtle poster artwork visible below its title plate. */
+.hero-card-turtle .hero-card-art{background:#174751}
+.hero-card-turtle-artwork{display:block;width:100%;height:100%;object-fit:contain;object-position:center;background:#174751}
+.hero-stamp{top:5%;right:5%}
+@media(max-width:720px){.hero-stamp{display:none}}
