@@ -1,0 +1,16 @@
+name = "playeyesr-demo-access"
+main = "src/index.mjs"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+SITE_ORIGIN = "https://playeyesr-studio.github.io"
+
+[[ratelimits]]
+name = "ACCESS_RATE_LIMITER"
+# Choose a positive numeric namespace ID that is unused in your Cloudflare account.
+namespace_id = "60512024"
+
+[ratelimits.simple]
+limit = 5
+period = 60
