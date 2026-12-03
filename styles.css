@@ -50,8 +50,8 @@
 .demo-card-turtle .demo-card-logo{background:linear-gradient(145deg,#a7eeaa,#56c4b5 58%,#39768b)}
 .demo-card-logo img{display:block;width:100%;height:auto;max-height:220px;object-fit:contain}
 .demo-card-copy{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:25px 22px}
-.restricted-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 9px;border:1px solid #ffb56a55;color:#ffd39b;font:8px var(--mono);letter-spacing:.12em}
-.restricted-badge i{width:6px;height:6px;border-radius:50%;background:#ffad61;box-shadow:0 0 10px #ffad61}
+.development-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 9px;border:1px solid #ffb56a55;color:#ffd39b;font:8px var(--mono);letter-spacing:.12em}
+.development-badge i{width:6px;height:6px;border-radius:50%;background:#ffad61;box-shadow:0 0 10px #ffad61}
 .demo-card-copy h3{margin:17px 0 8px;font-size:clamp(20px,2vw,28px);line-height:1.1;letter-spacing:-.045em}
 .demo-card-copy p{margin:0 0 18px;color:#a9aca2;font-size:11px;line-height:1.7}
 .button-mint{background:var(--mint);color:#123a39}
@@ -111,16 +111,3 @@
   .hero-sticker,.hero-stamp{display:none}
 }
 @media(max-width:390px){.hero-card{height:304px;grid-template-rows:auto 100px minmax(0,1fr) auto}.hero-card-logo{height:100px}}
-
-.demo-access-form{display:grid;gap:8px;width:100%;margin:0}
-.demo-access-form[hidden],.demo-request-fallback[hidden]{display:none!important}
-.demo-access-form>label{font:8px var(--mono);letter-spacing:.12em;color:#a9aca2}
-.demo-access-controls{display:flex;align-items:stretch;gap:8px;width:100%;min-width:0}
-.demo-access-controls input{flex:1;min-width:0;width:70px;border:1px solid #ffffff35;border-radius:3px;padding:0 11px;background:#0f120f;color:var(--paper);font:12px var(--mono)}
-.demo-access-controls input:focus{outline:2px solid var(--mint);outline-offset:2px}
-.demo-access-controls .button{gap:10px;white-space:nowrap}
-.demo-access-controls button:disabled{opacity:.65;cursor:wait;transform:none}
-.access-feedback{min-height:1.45em;margin:0;color:#b7c1b1;font-size:10px;line-height:1.45}
-.access-feedback[data-state="error"]{color:#ffb2a1}
-.access-feedback[data-state="success"]{color:var(--mint)}
-@media(max-width:520px){.demo-access-controls{flex-direction:column}.demo-access-controls input{min-height:44px;width:100%}.demo-access-controls .button{width:100%}}
